@@ -22,4 +22,4 @@ Figure 8: ![Fig8](https://github.com/ygraigarw/SpatialConditionalExtremesSatelli
 Figure 9: ![Fig9](https://github.com/ygraigarw/SpatialConditionalExtremesSatellite/blob/IllustrativeHistoricalResults/Figure9.png)
 Figure 10: ![Fig10](https://github.com/ygraigarw/SpatialConditionalExtremesSatellite/blob/IllustrativeHistoricalResults/Figure10.png)
 
-**Supporting figures for different choices of extreme value threshold** will be added soon
+**Supporting figures for different choices of extreme value threshold** can be found here: https://github.com/ygraigarw/SpatialConditionalExtremesSatellite/blob/master/ShooterEASensitivities.pdf
